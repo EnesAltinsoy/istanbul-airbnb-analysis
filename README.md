@@ -12,7 +12,7 @@ A data analytics project that cleans, analyses and visualises 27,232 Airbnb list
 
 The Power BI dashboard has four pages: **Overview**, **Price**, **Hosts** and **Demand**.
 
-- Power BI file: [`dashboard/istanbul_airbnb_dashboard.pbix`](dashboard/) (open with Power BI Desktop)
+- Power BI file: [`dashboard/istanbul_airbnb_dashboard_GUNCEL_V2.pbix`](dashboard/istanbul_airbnb_dashboard_GUNCEL_V2.pbix) (download and open with Power BI Desktop)
 - PDF export of all four pages: [`dashboard/istanbul_airbnb_dashboard.pdf`](dashboard/istanbul_airbnb_dashboard.pdf)
 
 *Publish to web is disabled by our university's Power BI administrator, so the dashboard is shared here as a .pbix file, a PDF export and screenshots, and shown live during the presentation.*
