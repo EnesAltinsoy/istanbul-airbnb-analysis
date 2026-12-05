@@ -4,7 +4,7 @@
 
 A data analytics project that cleans, analyses and visualises 27,232 Airbnb listings in Istanbul to explain what moves the nightly price, where listings concentrate, and how hosts and demand differ across the city.
 
-**Team:** [Member 1] · [Member 2]
+**Team:** Enes Altınsoy · Rahman Kaya
 
 **Tools:** Python (pandas, NumPy, matplotlib) in Jupyter notebooks · Power BI Desktop
 
