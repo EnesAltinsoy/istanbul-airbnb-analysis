@@ -1,7 +1,0 @@
-Step,Result,Listings affected
-1. Drop empty / unused columns,90 → 49 columns,0
-2. Fix data types,"price, bathrooms, booleans, dates converted",0
-3. Label short-term vs. monthly,stay_type column added,10176
-4. Listings without a price,"kept, excluded from price analysis",2679
-5. Remove price outliers (1st–99th pct per segment),price set to empty,494
-6. Create new variables,23 new columns,0
